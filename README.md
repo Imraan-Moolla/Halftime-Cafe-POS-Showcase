@@ -4,7 +4,7 @@ I built and deployed the point-of-sale system used at Halftime Café in Cape Tow
 
 **Built with C#, .NET 10, Blazor Server and PostgreSQL 18.** The till runs on a local PC, with Android tablets at the kitchen and barista stations.
 
-![Cashier till with a searchable menu, category filters and an order panel](screenshots/01-cashier-till.png)
+![Cashier till with a searchable menu, category filters and an order panel](Halftime-Screenshots/screenshots/01-cashier-till.png)
 
 ## How an order moves through the café
 
@@ -15,7 +15,7 @@ I built and deployed the point-of-sale system used at Halftime Café in Cape Tow
 3. **At the barista station**, the hot chocolate is still in the drinks queue. The full-order view shows that the kitchen has already finished the burger.
 4. **Back at the till**, the cashier sees `Food 1/1`, `Drinks 0/1` and `Unpaid`. Order #109 stays under **Coming up**. On the same screen, takeaway order #107 is paid and ready, so the cashier can hand it over.
 
-![Cashier order board showing order 109 waiting for a drink and order 107 ready for collection](screenshots/02-cashier-orders.png)
+![Cashier order board showing order 109 waiting for a drink and order 107 ready for collection](Halftime-Screenshots/screenshots/02-cashier-orders.png)
 
 <details>
 <summary>View the kitchen and barista screens for the same order</summary>
@@ -24,13 +24,13 @@ I built and deployed the point-of-sale system used at Halftime Café in Cape Tow
 
 The food queue shows quantities, preparation notes and time since the order was placed. Staff can mark items ready, mark their part of a ticket ready together, print a ticket or undo a ready action.
 
-![Kitchen queue with steak preparation notes and the completed burger on order 109](screenshots/03-kitchen.png)
+![Kitchen queue with steak preparation notes and the completed burger on order 109](Halftime-Screenshots/screenshots/03-kitchen.png)
 
 ### Barista
 
 The drinks queue shows the item and size the barista needs to prepare. The full-order panel keeps the rest of the ticket visible so both stations can coordinate handover.
 
-![Barista queue showing the outstanding short hot chocolate on order 109](screenshots/04-barista.png)
+![Barista queue showing the outstanding short hot chocolate on order 109](Halftime-Screenshots/screenshots/04-barista.png)
 
 </details>
 
@@ -49,14 +49,14 @@ The application uses role checks to control access to its pages. Each staff memb
 
 The manager hub brings sales, service and stock information into one place. Supervisors can select a trading period and review takings, revenue excluding VAT, order count, average order value and estimated gross profit. The dashboard also breaks down payments, tips, discounts, voids and recorded waste. Automated email reports give the owners another way to review trading activity.
 
-![Manager overview with date filters, takings, payment breakdown and estimated gross profit](screenshots/05-manager-overview.png)
+![Manager overview with date filters, takings, payment breakdown and estimated gross profit](Halftime-Screenshots/screenshots/05-manager-overview.png)
 
 <details>
 <summary>Peak times and late-night trading</summary>
 
 The hourly chart and weekday heatmap show when orders come in. The café can configure when its trading day ends. With a 04:00 cutoff, for example, a sale at 00:30 still counts toward the trading day that began the previous morning. This keeps one late shift together in the reports.
 
-![Hourly order volume and heatmap grouped by trading day](screenshots/06-peak-times.png)
+![Hourly order volume and heatmap grouped by trading day](Halftime-Screenshots/screenshots/06-peak-times.png)
 
 </details>
 
@@ -65,7 +65,7 @@ The hourly chart and weekday heatmap show when orders come in. The café can con
 
 Supervisors manage categories, items, prices, sizes, preparation stations and add-ons. A burger side can be a free choice, while oat milk can carry an extra charge and use its own stock. Items can be hidden from the till while preserving their sales history. The menu screen also flags items without recipes so supervisors can see where stock tracking is incomplete.
 
-![Menu management showing item prices, kitchen routing, visibility and add-on options](screenshots/07-menu.png)
+![Menu management showing item prices, kitchen routing, visibility and add-on options](Halftime-Screenshots/screenshots/07-menu.png)
 
 </details>
 
@@ -74,7 +74,7 @@ Supervisors manage categories, items, prices, sizes, preparation stations and ad
 
 The inventory screen tracks ingredients in the units the café uses, including grams, millilitres and individual units. Staff with supervisor access can receive deliveries, adjust quantities, review stock history and filter for ingredients that need attention. Each ingredient has its own low-stock threshold.
 
-![Ingredient inventory showing current quantities, units, low-stock thresholds and adjustment controls](screenshots/08-inventory.png)
+![Ingredient inventory showing current quantities, units, low-stock thresholds and adjustment controls](Halftime-Screenshots/screenshots/08-inventory.png)
 
 </details>
 
